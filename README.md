@@ -14,10 +14,10 @@ GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
 ## Use
 New workout opens the card fields. Blank fields mean not performed/not measured. Save, then tap a history row to review or edit. Multiple sessions per date are allowed. CSV export shares a wide table (one row per session); SQLite backup exports a separate consistent database snapshot. Use the OS share to save files to a location of your choice. Export regularly before uninstalling. Body and machine weights assumed pounds; speed unit is user-consistent. Each strength exercise stores one sets/reps/weight combination, as on the card.
 
+## Storage and source
+Session table: Id (text primary key), Day (indexed ISO date), Data (JSON text containing card fields). Store.cs defines schema, card fields, and export. EditPage.cs is the entry screen; HomePage.cs is history/export. Data is stored in the app private directory, not separately encrypted. Exports contain personal workout health information; protect them. No medical interpretation is provided.
+
 ## Terms
 **Rep**: One complete movement of an exercise (e.g., one squat, one bench press)
 
 **Set**: A cluster of consecutive reps before rest (e.g., 3 sets of 10 reps = 30 total reps)
-
-## Storage and source
-Session table: Id (text primary key), Day (indexed ISO date), Data (JSON text containing card fields). Store.cs defines schema, card fields, and export. EditPage.cs is the entry screen; HomePage.cs is history/export. Data is stored in the app private directory, not separately encrypted. Exports contain personal workout health information; protect them. No medical interpretation is provided.
