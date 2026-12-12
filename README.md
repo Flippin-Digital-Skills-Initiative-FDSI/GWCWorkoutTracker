@@ -1,6 +1,7 @@
 ![Program Icon](android-chrome-192x192.png)
 
-# GWC Workout Tracker
+# GWC Workout Tracker 
+#### (An AI Generated program by ChatGPT)
 Version 1.0.0:
 
 ## What is the purpose of this program?
