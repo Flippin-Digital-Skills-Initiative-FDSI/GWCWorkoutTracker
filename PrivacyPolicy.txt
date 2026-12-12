@@ -1,0 +1,6 @@
+﻿Privacy
+
+No personal information is collected or transmitted. All data is stored in the app private directory. Exports contain personal workout health information; protect them. Blood pressure, heart rate, weight and body fat are optional so users can choose what to record or not. No medical interpretation is provided.
+
+Storage and source
+Session table: Id (text primary key), Day (indexed ISO date), Data (JSON text containing card fields). Store.cs defines schema, card fields, and export. EditPage.cs is the entry screen; HomePage.cs is history/export. Data is stored in the app private directory, not separately encrypted. Exports contain personal workout health information; protect them. No medical interpretation is provided.
