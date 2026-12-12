@@ -1,3 +1,5 @@
+![Program Icon](android-chrome-192x192.png)
+
 # GWC Workout Tracker
 Unofficial personal workout log based on a scanned in GWC supplied paper workout tracking card. Written C# code-only MAUI UI, SQLite local storage, Android and iOS. No account or cloud service is used or required for this program. This program is completely free and provided "AS IS".
 
