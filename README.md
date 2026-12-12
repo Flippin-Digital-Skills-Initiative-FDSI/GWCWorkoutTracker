@@ -21,6 +21,3 @@ New workout opens the card fields. Blank fields mean not performed/not measured.
 
 ## Storage and source
 Session table: Id (text primary key), Day (indexed ISO date), Data (JSON text containing card fields). Store.cs defines schema, card fields, and export. EditPage.cs is the entry screen; HomePage.cs is history/export. Data is stored in the app private directory, not separately encrypted. Exports contain personal workout health information; protect them. No medical interpretation is provided.
-
-## 
-
